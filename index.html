@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management - CRUD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Student Management</h1>
+
+    <form id="studentForm" autocomplete="off">
+      <input type="text" id="studentId" placeholder="Student ID" readonly>
+      <input type="text" id="studentName" placeholder="Student Name" required>
+      <input type="number" id="studentAge" placeholder="Student Age" min="1" max="120" required>
+      <select id="studentGender" required>
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+      </select>
+      <div class="form-buttons">
+        <button type="submit" id="submitBtn" class="btn btn-green">Add Student</button>
+        <button type="button" id="cancelBtn" class="btn btn-gray" hidden>Cancel</button>
+      </div>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Gender</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="studentTableBody"></tbody>
+    </table>
+    <p id="emptyMsg" class="empty" hidden>No students yet.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
